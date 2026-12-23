@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Downloaded and generated datasets
+/data/raw/
+/data/processed/*.npy
+
+# Generated experiment outputs
+/experiments/
+
+# Training and optimization artifacts
+/models/**/*.pt
+/models/**/*.onnx
+!/models/corrected/acoustic_cnn_pruned30_int8_corrected.onnx
+/models/**/*.onnx.data
+/models/**/*.bin
+/models/**/*.npz

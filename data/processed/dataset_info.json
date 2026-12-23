@@ -1,0 +1,17 @@
+{
+  "count": 320,
+  "normal": 160,
+  "anomalous": 160,
+  "machine_ids": [
+    "00",
+    "02",
+    "04",
+    "06"
+  ],
+  "sample_rate": 16000,
+  "duration_seconds": 10.0,
+  "feature_shape": [
+    64,
+    313
+  ]
+}

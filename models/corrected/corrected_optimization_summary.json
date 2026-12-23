@@ -1,0 +1,12 @@
+{
+  "fp16": "C:\\Users\\moham\\Desktop\\ROC3\\EIA\\PROJET_EIA\\models\\corrected\\acoustic_cnn_fp16_corrected.onnx",
+  "int8": "C:\\Users\\moham\\Desktop\\ROC3\\EIA\\PROJET_EIA\\models\\corrected\\acoustic_cnn_int8_corrected.onnx",
+  "pruned": "C:\\Users\\moham\\Desktop\\ROC3\\EIA\\PROJET_EIA\\models\\corrected\\acoustic_cnn_pruned30_corrected.onnx",
+  "pruned_pt": "C:\\Users\\moham\\Desktop\\ROC3\\EIA\\PROJET_EIA\\models\\corrected\\acoustic_cnn_pruned30_corrected.pt",
+  "pruned_int8": "C:\\Users\\moham\\Desktop\\ROC3\\EIA\\PROJET_EIA\\models\\corrected\\acoustic_cnn_pruned30_int8_corrected.onnx",
+  "pruned_sparsity": 0.29864887593205136,
+  "calibration_machine_ids": [
+    "00",
+    "02"
+  ]
+}

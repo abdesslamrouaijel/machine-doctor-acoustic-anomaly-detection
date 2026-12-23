@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine Doctor</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">EDGE ACOUTIC MONITORING</p>
+        <h1>MACHINE DOCTOR</h1>
+        <p class="subtitle">AI-Powered Industrial Acoustic Monitoring</p>
+      </div>
+      <div class="status"><span id="connectionDot"></span><span id="connectionText">Checking</span></div>
+    </header>
+
+    <section class="grid">
+      <article class="card recording">
+        <div class="card-head"><h2>Audio Capture</h2><span id="duration">00:00</span></div>
+        <div class="waveform" id="waveform"><canvas id="waveCanvas"></canvas></div>
+        <audio id="player" controls></audio>
+        <div class="actions">
+          <button id="recordButton" class="primary">Start Recording</button>
+          <button id="stopButton" disabled>Stop</button>
+          <button id="clearButton">Clear</button>
+          <label class="upload">Upload WAV<input id="fileInput" type="file" accept=".wav,.mp3,.m4a,.ogg,.flac,.webm,audio/*"></label>
+        </div>
+        <p class="guidance">Record 8–10 seconds, 20–50 cm from a fan or pump, with minimal background noise.</p>
+      </article>
+
+      <article class="card result">
+        <div class="card-head"><h2>AI Analysis</h2><span id="modelName">Loading model</span></div>
+        <div class="status-ring" id="statusRing"><strong id="prediction">WAITING</strong></div>
+        <div class="metrics">
+          <div><span>Anomaly score</span><strong id="score">—</strong></div>
+          <div><span>Confidence</span><strong id="confidence">—</strong></div>
+          <div><span>Processing</span><strong id="processing">—</strong></div>
+        </div>
+        <button id="analyzeButton" class="analyze" disabled>ANALYZE SOUND</button>
+        <p id="interpretation" class="interpretation">Upload or record audio to begin.</p>
+      </article>
+
+      <article class="card history">
+        <div class="card-head"><h2>Session History</h2></div>
+        <div id="historyList" class="history-list"><p>No analyses yet.</p></div>
+      </article>
+
+      <article class="card technical">
+        <div class="card-head"><h2>Technical Status</h2></div>
+        <dl>
+          <div><dt>Precision</dt><dd id="precision">—</dd></div>
+          <div><dt>Backend</dt><dd id="backend">—</dd></div>
+          <div><dt>Model size</dt><dd id="modelSize">—</dd></div>
+          <div><dt>Category</dt><dd>Fan / Binary anomaly</dd></div>
+        </dl>
+      </article>
+    </section>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

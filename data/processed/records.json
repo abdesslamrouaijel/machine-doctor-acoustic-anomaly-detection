@@ -1,0 +1,2242 @@
+[
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000000.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000000.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000001.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000001.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000002.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000002.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000003.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000003.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000004.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000004.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000005.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000005.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000006.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000006.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000007.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000007.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000008.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000008.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000009.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000009.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000010.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000010.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000011.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000011.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000012.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000012.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000013.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000013.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000014.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000014.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000015.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000015.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000016.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000016.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000017.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000017.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000018.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000018.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000019.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000019.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000020.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000020.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000021.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000021.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000022.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000022.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000023.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000023.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000024.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000024.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000025.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000025.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000026.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000026.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000027.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000027.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000028.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000028.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000029.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000029.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000030.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000030.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000031.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000031.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000032.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000032.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000033.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000033.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000034.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000034.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000035.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000035.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000036.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000036.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000037.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000037.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000038.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000038.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\abnormal\\00000039.wav",
+    "feature": "data\\processed\\id_00__abnormal__00000039.wav.npy",
+    "label": 1,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000000.wav",
+    "feature": "data\\processed\\id_00__normal__00000000.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000001.wav",
+    "feature": "data\\processed\\id_00__normal__00000001.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000002.wav",
+    "feature": "data\\processed\\id_00__normal__00000002.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000003.wav",
+    "feature": "data\\processed\\id_00__normal__00000003.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000004.wav",
+    "feature": "data\\processed\\id_00__normal__00000004.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000005.wav",
+    "feature": "data\\processed\\id_00__normal__00000005.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000006.wav",
+    "feature": "data\\processed\\id_00__normal__00000006.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000007.wav",
+    "feature": "data\\processed\\id_00__normal__00000007.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000008.wav",
+    "feature": "data\\processed\\id_00__normal__00000008.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000009.wav",
+    "feature": "data\\processed\\id_00__normal__00000009.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000010.wav",
+    "feature": "data\\processed\\id_00__normal__00000010.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000011.wav",
+    "feature": "data\\processed\\id_00__normal__00000011.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000012.wav",
+    "feature": "data\\processed\\id_00__normal__00000012.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000013.wav",
+    "feature": "data\\processed\\id_00__normal__00000013.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000014.wav",
+    "feature": "data\\processed\\id_00__normal__00000014.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000015.wav",
+    "feature": "data\\processed\\id_00__normal__00000015.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000016.wav",
+    "feature": "data\\processed\\id_00__normal__00000016.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000017.wav",
+    "feature": "data\\processed\\id_00__normal__00000017.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000018.wav",
+    "feature": "data\\processed\\id_00__normal__00000018.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000019.wav",
+    "feature": "data\\processed\\id_00__normal__00000019.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000020.wav",
+    "feature": "data\\processed\\id_00__normal__00000020.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000021.wav",
+    "feature": "data\\processed\\id_00__normal__00000021.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000022.wav",
+    "feature": "data\\processed\\id_00__normal__00000022.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000023.wav",
+    "feature": "data\\processed\\id_00__normal__00000023.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000024.wav",
+    "feature": "data\\processed\\id_00__normal__00000024.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000025.wav",
+    "feature": "data\\processed\\id_00__normal__00000025.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000026.wav",
+    "feature": "data\\processed\\id_00__normal__00000026.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000027.wav",
+    "feature": "data\\processed\\id_00__normal__00000027.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000028.wav",
+    "feature": "data\\processed\\id_00__normal__00000028.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000029.wav",
+    "feature": "data\\processed\\id_00__normal__00000029.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000030.wav",
+    "feature": "data\\processed\\id_00__normal__00000030.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000031.wav",
+    "feature": "data\\processed\\id_00__normal__00000031.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000032.wav",
+    "feature": "data\\processed\\id_00__normal__00000032.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000033.wav",
+    "feature": "data\\processed\\id_00__normal__00000033.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000034.wav",
+    "feature": "data\\processed\\id_00__normal__00000034.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000035.wav",
+    "feature": "data\\processed\\id_00__normal__00000035.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000036.wav",
+    "feature": "data\\processed\\id_00__normal__00000036.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000037.wav",
+    "feature": "data\\processed\\id_00__normal__00000037.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000038.wav",
+    "feature": "data\\processed\\id_00__normal__00000038.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_00\\normal\\00000039.wav",
+    "feature": "data\\processed\\id_00__normal__00000039.wav.npy",
+    "label": 0,
+    "machine_id": "00",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000000.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000000.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000001.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000001.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000002.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000002.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000003.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000003.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000004.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000004.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000005.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000005.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000006.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000006.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000007.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000007.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000008.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000008.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000009.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000009.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000010.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000010.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000011.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000011.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000012.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000012.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000013.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000013.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000014.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000014.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000015.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000015.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000016.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000016.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000017.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000017.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000018.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000018.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000019.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000019.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000020.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000020.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000021.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000021.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000022.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000022.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000023.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000023.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000024.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000024.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000025.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000025.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000026.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000026.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000027.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000027.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000028.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000028.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000029.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000029.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000030.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000030.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000031.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000031.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000032.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000032.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000033.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000033.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000034.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000034.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000035.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000035.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000036.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000036.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000037.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000037.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000038.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000038.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\abnormal\\00000039.wav",
+    "feature": "data\\processed\\id_02__abnormal__00000039.wav.npy",
+    "label": 1,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000000.wav",
+    "feature": "data\\processed\\id_02__normal__00000000.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000001.wav",
+    "feature": "data\\processed\\id_02__normal__00000001.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000002.wav",
+    "feature": "data\\processed\\id_02__normal__00000002.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000003.wav",
+    "feature": "data\\processed\\id_02__normal__00000003.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000004.wav",
+    "feature": "data\\processed\\id_02__normal__00000004.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000005.wav",
+    "feature": "data\\processed\\id_02__normal__00000005.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000006.wav",
+    "feature": "data\\processed\\id_02__normal__00000006.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000007.wav",
+    "feature": "data\\processed\\id_02__normal__00000007.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000008.wav",
+    "feature": "data\\processed\\id_02__normal__00000008.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000009.wav",
+    "feature": "data\\processed\\id_02__normal__00000009.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000010.wav",
+    "feature": "data\\processed\\id_02__normal__00000010.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000011.wav",
+    "feature": "data\\processed\\id_02__normal__00000011.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000012.wav",
+    "feature": "data\\processed\\id_02__normal__00000012.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000013.wav",
+    "feature": "data\\processed\\id_02__normal__00000013.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000014.wav",
+    "feature": "data\\processed\\id_02__normal__00000014.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000015.wav",
+    "feature": "data\\processed\\id_02__normal__00000015.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000016.wav",
+    "feature": "data\\processed\\id_02__normal__00000016.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000017.wav",
+    "feature": "data\\processed\\id_02__normal__00000017.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000018.wav",
+    "feature": "data\\processed\\id_02__normal__00000018.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000019.wav",
+    "feature": "data\\processed\\id_02__normal__00000019.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000020.wav",
+    "feature": "data\\processed\\id_02__normal__00000020.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000021.wav",
+    "feature": "data\\processed\\id_02__normal__00000021.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000022.wav",
+    "feature": "data\\processed\\id_02__normal__00000022.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000023.wav",
+    "feature": "data\\processed\\id_02__normal__00000023.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000024.wav",
+    "feature": "data\\processed\\id_02__normal__00000024.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000025.wav",
+    "feature": "data\\processed\\id_02__normal__00000025.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000026.wav",
+    "feature": "data\\processed\\id_02__normal__00000026.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000027.wav",
+    "feature": "data\\processed\\id_02__normal__00000027.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000028.wav",
+    "feature": "data\\processed\\id_02__normal__00000028.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000029.wav",
+    "feature": "data\\processed\\id_02__normal__00000029.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000030.wav",
+    "feature": "data\\processed\\id_02__normal__00000030.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000031.wav",
+    "feature": "data\\processed\\id_02__normal__00000031.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000032.wav",
+    "feature": "data\\processed\\id_02__normal__00000032.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000033.wav",
+    "feature": "data\\processed\\id_02__normal__00000033.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000034.wav",
+    "feature": "data\\processed\\id_02__normal__00000034.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000035.wav",
+    "feature": "data\\processed\\id_02__normal__00000035.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000036.wav",
+    "feature": "data\\processed\\id_02__normal__00000036.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000037.wav",
+    "feature": "data\\processed\\id_02__normal__00000037.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000038.wav",
+    "feature": "data\\processed\\id_02__normal__00000038.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_02\\normal\\00000039.wav",
+    "feature": "data\\processed\\id_02__normal__00000039.wav.npy",
+    "label": 0,
+    "machine_id": "02",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000000.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000000.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000001.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000001.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000002.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000002.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000003.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000003.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000004.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000004.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000005.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000005.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000006.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000006.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000007.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000007.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000008.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000008.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000009.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000009.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000010.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000010.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000011.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000011.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000012.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000012.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000013.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000013.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000014.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000014.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000015.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000015.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000016.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000016.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000017.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000017.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000018.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000018.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000019.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000019.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000020.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000020.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000021.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000021.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000022.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000022.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000023.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000023.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000024.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000024.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000025.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000025.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000026.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000026.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000027.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000027.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000028.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000028.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000029.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000029.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000030.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000030.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000031.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000031.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000032.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000032.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000033.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000033.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000034.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000034.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000035.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000035.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000036.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000036.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000037.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000037.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000038.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000038.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\abnormal\\00000039.wav",
+    "feature": "data\\processed\\id_04__abnormal__00000039.wav.npy",
+    "label": 1,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000000.wav",
+    "feature": "data\\processed\\id_04__normal__00000000.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000001.wav",
+    "feature": "data\\processed\\id_04__normal__00000001.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000002.wav",
+    "feature": "data\\processed\\id_04__normal__00000002.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000003.wav",
+    "feature": "data\\processed\\id_04__normal__00000003.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000004.wav",
+    "feature": "data\\processed\\id_04__normal__00000004.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000005.wav",
+    "feature": "data\\processed\\id_04__normal__00000005.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000006.wav",
+    "feature": "data\\processed\\id_04__normal__00000006.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000007.wav",
+    "feature": "data\\processed\\id_04__normal__00000007.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000008.wav",
+    "feature": "data\\processed\\id_04__normal__00000008.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000009.wav",
+    "feature": "data\\processed\\id_04__normal__00000009.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000010.wav",
+    "feature": "data\\processed\\id_04__normal__00000010.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000011.wav",
+    "feature": "data\\processed\\id_04__normal__00000011.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000012.wav",
+    "feature": "data\\processed\\id_04__normal__00000012.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000013.wav",
+    "feature": "data\\processed\\id_04__normal__00000013.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000014.wav",
+    "feature": "data\\processed\\id_04__normal__00000014.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000015.wav",
+    "feature": "data\\processed\\id_04__normal__00000015.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000016.wav",
+    "feature": "data\\processed\\id_04__normal__00000016.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000017.wav",
+    "feature": "data\\processed\\id_04__normal__00000017.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000018.wav",
+    "feature": "data\\processed\\id_04__normal__00000018.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000019.wav",
+    "feature": "data\\processed\\id_04__normal__00000019.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000020.wav",
+    "feature": "data\\processed\\id_04__normal__00000020.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000021.wav",
+    "feature": "data\\processed\\id_04__normal__00000021.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000022.wav",
+    "feature": "data\\processed\\id_04__normal__00000022.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000023.wav",
+    "feature": "data\\processed\\id_04__normal__00000023.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000024.wav",
+    "feature": "data\\processed\\id_04__normal__00000024.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000025.wav",
+    "feature": "data\\processed\\id_04__normal__00000025.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000026.wav",
+    "feature": "data\\processed\\id_04__normal__00000026.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000027.wav",
+    "feature": "data\\processed\\id_04__normal__00000027.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000028.wav",
+    "feature": "data\\processed\\id_04__normal__00000028.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000029.wav",
+    "feature": "data\\processed\\id_04__normal__00000029.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000030.wav",
+    "feature": "data\\processed\\id_04__normal__00000030.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000031.wav",
+    "feature": "data\\processed\\id_04__normal__00000031.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000032.wav",
+    "feature": "data\\processed\\id_04__normal__00000032.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000033.wav",
+    "feature": "data\\processed\\id_04__normal__00000033.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000034.wav",
+    "feature": "data\\processed\\id_04__normal__00000034.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000035.wav",
+    "feature": "data\\processed\\id_04__normal__00000035.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000036.wav",
+    "feature": "data\\processed\\id_04__normal__00000036.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000037.wav",
+    "feature": "data\\processed\\id_04__normal__00000037.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000038.wav",
+    "feature": "data\\processed\\id_04__normal__00000038.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_04\\normal\\00000039.wav",
+    "feature": "data\\processed\\id_04__normal__00000039.wav.npy",
+    "label": 0,
+    "machine_id": "04",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000000.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000000.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000001.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000001.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000002.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000002.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000003.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000003.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000004.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000004.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000005.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000005.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000006.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000006.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000007.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000007.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000008.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000008.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000009.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000009.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000010.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000010.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000011.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000011.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000012.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000012.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000013.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000013.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000014.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000014.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000015.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000015.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000016.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000016.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000017.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000017.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000018.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000018.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000019.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000019.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000020.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000020.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000021.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000021.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000022.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000022.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000023.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000023.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000024.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000024.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000025.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000025.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000026.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000026.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000027.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000027.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000028.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000028.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000029.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000029.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000030.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000030.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000031.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000031.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000032.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000032.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000033.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000033.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000034.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000034.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000035.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000035.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000036.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000036.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000037.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000037.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000038.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000038.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\abnormal\\00000039.wav",
+    "feature": "data\\processed\\id_06__abnormal__00000039.wav.npy",
+    "label": 1,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000000.wav",
+    "feature": "data\\processed\\id_06__normal__00000000.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000001.wav",
+    "feature": "data\\processed\\id_06__normal__00000001.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000002.wav",
+    "feature": "data\\processed\\id_06__normal__00000002.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000003.wav",
+    "feature": "data\\processed\\id_06__normal__00000003.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000004.wav",
+    "feature": "data\\processed\\id_06__normal__00000004.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000005.wav",
+    "feature": "data\\processed\\id_06__normal__00000005.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000006.wav",
+    "feature": "data\\processed\\id_06__normal__00000006.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000007.wav",
+    "feature": "data\\processed\\id_06__normal__00000007.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000008.wav",
+    "feature": "data\\processed\\id_06__normal__00000008.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000009.wav",
+    "feature": "data\\processed\\id_06__normal__00000009.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000010.wav",
+    "feature": "data\\processed\\id_06__normal__00000010.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000011.wav",
+    "feature": "data\\processed\\id_06__normal__00000011.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000012.wav",
+    "feature": "data\\processed\\id_06__normal__00000012.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000013.wav",
+    "feature": "data\\processed\\id_06__normal__00000013.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000014.wav",
+    "feature": "data\\processed\\id_06__normal__00000014.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000015.wav",
+    "feature": "data\\processed\\id_06__normal__00000015.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000016.wav",
+    "feature": "data\\processed\\id_06__normal__00000016.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000017.wav",
+    "feature": "data\\processed\\id_06__normal__00000017.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000018.wav",
+    "feature": "data\\processed\\id_06__normal__00000018.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000019.wav",
+    "feature": "data\\processed\\id_06__normal__00000019.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000020.wav",
+    "feature": "data\\processed\\id_06__normal__00000020.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000021.wav",
+    "feature": "data\\processed\\id_06__normal__00000021.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000022.wav",
+    "feature": "data\\processed\\id_06__normal__00000022.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000023.wav",
+    "feature": "data\\processed\\id_06__normal__00000023.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000024.wav",
+    "feature": "data\\processed\\id_06__normal__00000024.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000025.wav",
+    "feature": "data\\processed\\id_06__normal__00000025.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000026.wav",
+    "feature": "data\\processed\\id_06__normal__00000026.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000027.wav",
+    "feature": "data\\processed\\id_06__normal__00000027.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000028.wav",
+    "feature": "data\\processed\\id_06__normal__00000028.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000029.wav",
+    "feature": "data\\processed\\id_06__normal__00000029.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000030.wav",
+    "feature": "data\\processed\\id_06__normal__00000030.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000031.wav",
+    "feature": "data\\processed\\id_06__normal__00000031.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000032.wav",
+    "feature": "data\\processed\\id_06__normal__00000032.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000033.wav",
+    "feature": "data\\processed\\id_06__normal__00000033.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000034.wav",
+    "feature": "data\\processed\\id_06__normal__00000034.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000035.wav",
+    "feature": "data\\processed\\id_06__normal__00000035.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000036.wav",
+    "feature": "data\\processed\\id_06__normal__00000036.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000037.wav",
+    "feature": "data\\processed\\id_06__normal__00000037.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000038.wav",
+    "feature": "data\\processed\\id_06__normal__00000038.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  },
+  {
+    "wav": "data\\raw\\fan\\id_06\\normal\\00000039.wav",
+    "feature": "data\\processed\\id_06__normal__00000039.wav.npy",
+    "label": 0,
+    "machine_id": "06",
+    "category": "fan"
+  }
+]

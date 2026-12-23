@@ -1,0 +1,12 @@
+{
+  "correct": true,
+  "decoded_values": 89412,
+  "payload_bytes": 81284,
+  "metadata_bytes": 12544,
+  "payload_plus_metadata_bytes": 93828,
+  "quantized_parameter_bytes": 89412,
+  "payload_compression_ratio": 0.9090949760658524,
+  "payload_plus_metadata_compression_ratio": 1.0493893437122535,
+  "encoding_time_seconds": 0.04620960005559027,
+  "decoding_time_seconds": 0.08507309993728995
+}

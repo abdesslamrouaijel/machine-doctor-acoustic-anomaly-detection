@@ -1,0 +1,27 @@
+{
+  "train": {
+    "count": 160,
+    "normal": 80,
+    "anomalous": 80,
+    "machine_ids": [
+      "00",
+      "02"
+    ]
+  },
+  "val": {
+    "count": 80,
+    "normal": 40,
+    "anomalous": 40,
+    "machine_ids": [
+      "04"
+    ]
+  },
+  "test": {
+    "count": 80,
+    "normal": 40,
+    "anomalous": 40,
+    "machine_ids": [
+      "06"
+    ]
+  }
+}
